@@ -1,0 +1,85 @@
+/* Center the whole page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f0f0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* Form container styling */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    text-align: center;
+}
+
+/* Heading */
+h1 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #333;
+}
+
+/* Number input box */
+#textBox {
+    width: 80%;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid #bbb;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+#textBox:focus {
+    border-color: #007bff;
+}
+
+/* Radio button spacing */
+input[type="radio"] {
+    margin-top: 10px;
+}
+
+/* Labels for radio buttons */
+label {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Submit button */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    width: 80%;
+    font-size: 18px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Result text */
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
